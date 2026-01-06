@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "5wKNz1t/+Ts=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\X\\Desktop\\Projects\\SchedPay_Free\\Back-End\\DTO\\DTO.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\X\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.1\\microsoft.extensions.dependencyinjection.abstractions.10.0.1.nupkg.sha512",
+    "C:\\Users\\X\\.nuget\\packages\\microsoft.extensions.options\\10.0.1\\microsoft.extensions.options.10.0.1.nupkg.sha512",
+    "C:\\Users\\X\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.1\\microsoft.extensions.primitives.10.0.1.nupkg.sha512",
+    "C:\\Users\\X\\.nuget\\packages\\timezoneconverter\\7.2.0\\timezoneconverter.7.2.0.nupkg.sha512"
+  ],
+  "logs": []
+}

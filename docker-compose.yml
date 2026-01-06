@@ -1,0 +1,31 @@
+version: "3.9"
+
+services:
+  schedpay-api:
+    image: ozeryot/schedpay-api:latest
+    container_name: schedpay-api
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_URLS: http://0.0.0.0:8081
+      Database__AutoMigrate: "true"
+      Security__EnableHttpsRedirection: "false"
+    expose:
+      - "8081"
+    restart: unless-stopped
+    networks:
+      - schedpay-net
+
+  schedpay-web:
+    image: ozeryot/schedpay-web:latest
+    container_name: schedpay-web
+    depends_on:
+      - schedpay-api
+    ports:
+      - "8081:80"
+    restart: unless-stopped
+    networks:
+      - schedpay-net
+
+networks:
+  schedpay-net:
+    driver: bridge

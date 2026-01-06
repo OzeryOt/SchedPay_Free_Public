@@ -1,0 +1,361 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Common.Payload.Invalid" xml:space="preserve">
+    <value>Geçersiz istek verisi.</value>
+  </data>
+  <data name="Common.Operation.Failed" xml:space="preserve">
+    <value>İşlem gerçekleştirilemedi.</value>
+  </data>
+  <data name="Common.Record.NotFound" xml:space="preserve">
+    <value>İlgili kayıt bulunamadı.</value>
+  </data>
+  <data name="Common.Updated" xml:space="preserve">
+    <value>Kayıt başarıyla güncellendi.</value>
+  </data>
+  <data name="Common.Update.Duplicate" xml:space="preserve">
+    <value>Güncelleme başarısız. Telefon veya e-posta zaten kayıtlı olabilir.</value>
+  </data>
+  <data name="Appointment.Service.Required" xml:space="preserve">
+    <value>En az bir hizmet seçilmelidir.</value>
+  </data>
+  <data name="Appointment.Service.NotFound" xml:space="preserve">
+    <value>Seçilen hizmetlerden biri veya birkaçı bulunamadı.</value>
+  </data>
+  <data name="Appointment.Service.Inactive" xml:space="preserve">
+    <value>Seçilen hizmetlerden biri veya birkaçı aktif değil.</value>
+  </data>
+  <data name="Appointment.Service.Price.Invalid" xml:space="preserve">
+    <value>Hizmet tutarları negatif olamaz.</value>
+  </data>
+  <data name="Appointment.Created" xml:space="preserve">
+    <value>Randevu başarıyla oluşturuldu.</value>
+  </data>
+  <data name="Appointment.Create.Failed" xml:space="preserve">
+    <value>Randevu oluşturulamadı.</value>
+  </data>
+  <data name="Customer.Found" xml:space="preserve">
+    <value>Müşteri bulundu.</value>
+  </data>
+  <data name="Customer.NotFound" xml:space="preserve">
+    <value>Müşteri bulunamadı.</value>
+  </data>
+  <data name="Dashboard.Fetch.Success" xml:space="preserve">
+    <value>Dashboard verileri başarıyla alındı.</value>
+  </data>
+  <data name="Dashboard.Metric.FirstPayment" xml:space="preserve">
+    <value>İlk ödeme</value>
+  </data>
+  <data name="Dashboard.Metric.UnpaidFirstPayment" xml:space="preserve">
+    <value>Ödenmeyen ilk ödeme</value>
+  </data>
+  <data name="Dashboard.Metric.Collected" xml:space="preserve">
+    <value>Tahsil edilen</value>
+  </data>
+  <data name="Dashboard.Metric.Pending" xml:space="preserve">
+    <value>Alınacak</value>
+  </data>
+  <data name="Dashboard.Metric.AppointmentCount" xml:space="preserve">
+    <value>Randevu sayısı</value>
+  </data>
+  <data name="Dashboard.Metric.ServiceAdded" xml:space="preserve">
+    <value>Eklenen hizmet adedi</value>
+  </data>
+  <data name="Dashboard.Metric.DistinctService" xml:space="preserve">
+    <value>Farklı hizmet sayısı</value>
+  </data>
+  <data name="Time.Today" xml:space="preserve">
+    <value>Bugün</value>
+  </data>
+  <data name="Time.ThisWeek" xml:space="preserve">
+    <value>Bu hafta</value>
+  </data>
+  <data name="Time.ThisMonth" xml:space="preserve">
+    <value>Bu ay</value>
+  </data>
+  <data name="Time.ThisYear" xml:space="preserve">
+    <value>Bu yıl</value>
+  </data>
+  <data name="Time.Total" xml:space="preserve">
+    <value>Toplam</value>
+  </data>
+  <data name="User.NotFound" xml:space="preserve">
+    <value>Kullanıcı bulunamadı.</value>
+  </data>
+  <data name="User.Delete.Success" xml:space="preserve">
+    <value>Kullanıcı başarıyla silindi.</value>
+  </data>
+  <data name="User.Delete.Forbidden.First" xml:space="preserve">
+    <value>İlk oluşturulan kullanıcı silinemez.</value>
+  </data>
+  <data name="User.Password.Changed" xml:space="preserve">
+    <value>Şifre başarıyla değiştirildi.</value>
+  </data>
+  <data name="User.Username.Exists" xml:space="preserve">
+    <value>Kullanıcı adı zaten kullanımda.</value>
+  </data>
+  <data name="User.Email.Exists" xml:space="preserve">
+    <value>E-posta adresi zaten kullanımda.</value>
+  </data>
+  <data name="Service.NotFound" xml:space="preserve">
+    <value>Hizmet bulunamadı.</value>
+  </data>
+  <data name="Service.Create.Success" xml:space="preserve">
+    <value>Hizmetler başarıyla oluşturuldu.</value>
+  </data>
+  <data name="Service.All.Exists" xml:space="preserve">
+    <value>Tüm hizmetler zaten mevcut.</value>
+  </data>
+  <data name="Service.Delivered.Success" xml:space="preserve">
+    <value>Hizmetler başarıyla teslim edildi.</value>
+  </data>
+  <data name="Service.Status.Updated" xml:space="preserve">
+    <value>Hizmet durumu güncellendi. Yeni durum: {0}</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Inactive" xml:space="preserve">
+    <value>Pasif</value>
+  </data>
+  <data name="Operation.Exception" xml:space="preserve">
+    <value>İşlem başarısız. Hata: {0}</value>
+  </data>
+  <data name="Sale.Create.Success" xml:space="preserve">
+    <value>Satış başarıyla oluşturuldu.</value>
+  </data>
+  <data name="Sale.Already.Exists" xml:space="preserve">
+    <value>Bu randevu için satış zaten mevcut.</value>
+  </data>
+  <data name="Sale.Total.Mismatch" xml:space="preserve">
+    <value>Toplam tutar, taksitlerin toplamıyla uyuşmuyor.</value>
+  </data>
+  <data name="Sale.Installment.Amount.Invalid" xml:space="preserve">
+    <value>Taksit tutarı sıfırdan büyük olmalıdır.</value>
+  </data>
+  <data name="Sale.Installment.Date.Invalid" xml:space="preserve">
+    <value>Taksit vade tarihleri sıralı olmalıdır.</value>
+  </data>
+  <data name="Sale.Appointment.NotFound" xml:space="preserve">
+    <value>Randevu bulunamadı.</value>
+  </data>
+  <data name="Sale.Appointment.NoService" xml:space="preserve">
+    <value>Randevuya ait hizmet bulunamadı.</value>
+  </data>
+  <data name="Installment.NotFound" xml:space="preserve">
+    <value>Taksit bulunamadı.</value>
+  </data>
+  <data name="Installment.CouldNotUpdate" xml:space="preserve">
+    <value>Taksit güncellenemedi.</value>
+  </data>
+  <data name="Installment.AlreadyPaid" xml:space="preserve">
+    <value>Bu taksit zaten ödenmiş.</value>
+  </data>
+  <data name="Installment.Previous.Required" xml:space="preserve">
+    <value>Önce önceki taksitlerin ödenmesi gerekir.</value>
+  </data>
+  <data name="Installment.Payment.Success" xml:space="preserve">
+    <value>Taksit başarıyla ödendi.</value>
+  </data>
+  <data name="Installment.Overdue.Fetch.Success" xml:space="preserve">
+    <value>Gecikmiş taksitler başarıyla alındı.</value>
+  </data>
+  <data name="Installment.Upcoming.Fetch.Success" xml:space="preserve">
+    <value>Yaklaşan taksitler başarıyla alındı.</value>
+  </data>
+  <data name="Appointment.Service.Count.Minimum" xml:space="preserve">
+    <value>En az bir hizmet seçilmelidir.</value>
+  </data>
+  <data name="Appointment.NotFound" xml:space="preserve">
+    <value>Randevu bulunamadı.</value>
+  </data>
+  <data name="Service.InvalidPayload" xml:space="preserve">
+    <value>Geçersiz istek verisi.</value>
+  </data>
+  <data name="Service.DropdownDelivered" xml:space="preserve">
+    <value>Hizmetler başarıyla teslim edildi.</value>
+  </data>
+  <data name="Service.UpdateFailedUniqueConstraint" xml:space="preserve">
+    <value>Güncelleme başarısız. Telefon veya e-posta zaten kayıtlı olabilir.</value>
+  </data>
+  <data name="Service.Updated.Successfully" xml:space="preserve">
+    <value>Kayıt başarıyla güncellendi.</value>
+  </data>
+  <data name="Service.NotFoundForUpdate" xml:space="preserve">
+    <value>Güncellenecek kayıt bulunamadı.</value>
+  </data>
+  <data name="Service.Inactive" xml:space="preserve">
+    <value>Hizmet pasif durumda.</value>
+  </data>
+  <data name="Service.Price.Invalid" xml:space="preserve">
+    <value>Hizmetin fiyatı geçerli değildir.</value>
+  </data>
+  <data name="InvalidPayload" xml:space="preserve">
+    <value>Geçersiz veri tipi.</value>
+  </data>
+  <data name="Customer.UpdateConflict" xml:space="preserve">
+    <value>Müşteri güncelleme çakışması.</value>
+  </data>
+  <data name="Appointment.NoServices" xml:space="preserve">
+    <value>Seçilen randevuda hizmet bulunamadı.</value>
+  </data>
+	<data name="Installment.AmountPositive" xml:space="preserve">
+  <value>Taksit tutarı sıfırdan büyük olmalıdır.</value>
+</data>
+
+	<data name="Installment.DatesOrder" xml:space="preserve">
+  <value>Taksit vade tarihleri artan sırada olmalıdır.</value>
+</data>
+
+	<data name="Installment.TotalMismatch" xml:space="preserve">
+  <value>Toplam tutar, taksitlerin toplamı ile uyuşmuyor.</value>
+</data>
+
+	<data name="Appointment.AlreadyUpdated" xml:space="preserve">
+  <value>Randevu daha önce güncellenmiştir.</value>
+</data>
+
+	<data name="Sale.CreatedSuccessfully" xml:space="preserve">
+  <value>Satış başarıyla oluşturuldu.</value>
+</data>
+
+	<data name="Service.AmountUpdated" xml:space="preserve">
+  <value>Hizmet tutarı başarıyla güncellendi.</value>
+</data>
+
+	<data name="Service.AllExist" xml:space="preserve">
+  <value>Tüm hizmetler zaten mevcut.</value>
+</data>
+
+	<data name="User.EmailAlreadyInUse" xml:space="preserve">
+  <value>E-posta adresi zaten kullanımda.</value>
+</data>
+
+	<data name="User.UsernameAlreadyInUse" xml:space="preserve">
+  <value>Kullanıcı adı zaten kullanımda.</value>
+</data>
+
+	<data name="User.NoneInSystem" xml:space="preserve">
+  <value>Sistemde kayıtlı kullanıcı bulunamadı.</value>
+</data>
+
+	<data name="User.FirstCannotDelete" xml:space="preserve">
+  <value>İlk oluşturulan kullanıcı silinemez.</value>
+</data>
+</root>

@@ -1,0 +1,13 @@
+C:\Users\X\Desktop\Projects\SchedPay_Free\Back-End\EL\bin\Debug\net10.0\EL.deps.json
+C:\Users\X\Desktop\Projects\SchedPay_Free\Back-End\EL\bin\Debug\net10.0\EL.dll
+C:\Users\X\Desktop\Projects\SchedPay_Free\Back-End\EL\bin\Debug\net10.0\EL.pdb
+C:\Users\X\Desktop\Projects\SchedPay_Free\Back-End\EL\obj\Debug\net10.0\EL.csproj.AssemblyReference.cache
+C:\Users\X\Desktop\Projects\SchedPay_Free\Back-End\EL\obj\Debug\net10.0\EL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\X\Desktop\Projects\SchedPay_Free\Back-End\EL\obj\Debug\net10.0\EL.AssemblyInfoInputs.cache
+C:\Users\X\Desktop\Projects\SchedPay_Free\Back-End\EL\obj\Debug\net10.0\EL.AssemblyInfo.cs
+C:\Users\X\Desktop\Projects\SchedPay_Free\Back-End\EL\obj\Debug\net10.0\EL.csproj.CoreCompileInputs.cache
+C:\Users\X\Desktop\Projects\SchedPay_Free\Back-End\EL\obj\Debug\net10.0\EL.sourcelink.json
+C:\Users\X\Desktop\Projects\SchedPay_Free\Back-End\EL\obj\Debug\net10.0\EL.dll
+C:\Users\X\Desktop\Projects\SchedPay_Free\Back-End\EL\obj\Debug\net10.0\refint\EL.dll
+C:\Users\X\Desktop\Projects\SchedPay_Free\Back-End\EL\obj\Debug\net10.0\EL.pdb
+C:\Users\X\Desktop\Projects\SchedPay_Free\Back-End\EL\obj\Debug\net10.0\ref\EL.dll

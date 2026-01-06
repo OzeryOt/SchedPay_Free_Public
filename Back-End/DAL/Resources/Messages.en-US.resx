@@ -1,0 +1,362 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="metadata">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" />
+							</xsd:sequence>
+							<xsd:attribute name="name" use="required" type="xsd:string" />
+							<xsd:attribute name="type" type="xsd:string" />
+							<xsd:attribute name="mimetype" type="xsd:string" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="assembly">
+						<xsd:complexType>
+							<xsd:attribute name="alias" type="xsd:string" />
+							<xsd:attribute name="name" type="xsd:string" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="Common.Payload.Invalid" xml:space="preserve">
+    <value>Invalid request payload.</value>
+  </data>
+	<data name="Common.Operation.Failed" xml:space="preserve">
+    <value>The operation could not be completed.</value>
+  </data>
+	<data name="Common.Record.NotFound" xml:space="preserve">
+    <value>The requested record was not found.</value>
+  </data>
+	<data name="Common.Updated" xml:space="preserve">
+    <value>Record updated successfully.</value>
+  </data>
+	<data name="Common.Update.Duplicate" xml:space="preserve">
+    <value>Update failed. Phone number or email may already be in use.</value>
+  </data>
+	<data name="Appointment.Service.Required" xml:space="preserve">
+    <value>At least one service must be selected.</value>
+  </data>
+	<data name="Appointment.Service.NotFound" xml:space="preserve">
+    <value>One or more selected services were not found.</value>
+  </data>
+	<data name="Appointment.Service.Inactive" xml:space="preserve">
+    <value>One or more selected services are inactive.</value>
+  </data>
+	<data name="Appointment.Service.Price.Invalid" xml:space="preserve">
+    <value>Service prices must be non-negative.</value>
+  </data>
+	<data name="Appointment.Created" xml:space="preserve">
+    <value>Appointment created successfully.</value>
+  </data>
+	<data name="Appointment.Create.Failed" xml:space="preserve">
+    <value>Failed to create appointment.</value>
+  </data>
+	<data name="Customer.Found" xml:space="preserve">
+    <value>Customer found.</value>
+  </data>
+	<data name="Customer.NotFound" xml:space="preserve">
+    <value>Customer not found.</value>
+  </data>
+	<data name="Dashboard.Fetch.Success" xml:space="preserve">
+    <value>Dashboard data retrieved successfully.</value>
+  </data>
+	<data name="Dashboard.Metric.FirstPayment" xml:space="preserve">
+    <value>First payment</value>
+  </data>
+	<data name="Dashboard.Metric.UnpaidFirstPayment" xml:space="preserve">
+    <value>Unpaid first payment</value>
+  </data>
+	<data name="Dashboard.Metric.Collected" xml:space="preserve">
+    <value>Collected</value>
+  </data>
+	<data name="Dashboard.Metric.Pending" xml:space="preserve">
+    <value>Pending</value>
+  </data>
+	<data name="Dashboard.Metric.AppointmentCount" xml:space="preserve">
+    <value>Appointment count</value>
+  </data>
+	<data name="Dashboard.Metric.ServiceAdded" xml:space="preserve">
+    <value>Services added</value>
+  </data>
+	<data name="Dashboard.Metric.DistinctService" xml:space="preserve">
+    <value>Distinct services</value>
+  </data>
+	<data name="Time.Today" xml:space="preserve">
+    <value>Today</value>
+  </data>
+	<data name="Time.ThisWeek" xml:space="preserve">
+    <value>This week</value>
+  </data>
+	<data name="Time.ThisMonth" xml:space="preserve">
+    <value>This month</value>
+  </data>
+	<data name="Time.ThisYear" xml:space="preserve">
+    <value>This year</value>
+  </data>
+	<data name="Time.Total" xml:space="preserve">
+    <value>Total</value>
+  </data>
+	<data name="User.NotFound" xml:space="preserve">
+    <value>User not found.</value>
+  </data>
+	<data name="User.Delete.Success" xml:space="preserve">
+    <value>User deleted successfully.</value>
+  </data>
+	<data name="User.Delete.Forbidden.First" xml:space="preserve">
+    <value>The first created user cannot be deleted.</value>
+  </data>
+	<data name="User.Password.Changed" xml:space="preserve">
+    <value>Password changed successfully.</value>
+  </data>
+	<data name="User.Username.Exists" xml:space="preserve">
+    <value>Username is already in use.</value>
+  </data>
+	<data name="User.Email.Exists" xml:space="preserve">
+    <value>Email is already in use.</value>
+  </data>
+	<data name="Service.NotFound" xml:space="preserve">
+    <value>Service not found.</value>
+  </data>
+	<data name="Service.Create.Success" xml:space="preserve">
+    <value>Services created successfully.</value>
+  </data>
+	<data name="Service.All.Exists" xml:space="preserve">
+    <value>All services already exist.</value>
+  </data>
+	<data name="Service.Delivered.Success" xml:space="preserve">
+    <value>Services delivered successfully.</value>
+  </data>
+	<data name="Service.Status.Updated" xml:space="preserve">
+    <value>Service status updated successfully. New status: {0}</value>
+  </data>
+	<data name="Active" xml:space="preserve">
+    <value>Active</value>
+  </data>
+	<data name="Inactive" xml:space="preserve">
+    <value>Inactive</value>
+  </data>
+	<data name="Operation.Exception" xml:space="preserve">
+    <value>Operation failed. Error: {0}</value>
+  </data>
+	<data name="Sale.Create.Success" xml:space="preserve">
+    <value>Sale created successfully.</value>
+  </data>
+	<data name="Sale.Already.Exists" xml:space="preserve">
+    <value>A sale for this appointment already exists.</value>
+  </data>
+	<data name="Sale.Total.Mismatch" xml:space="preserve">
+    <value>Total amount does not match the sum of installments.</value>
+  </data>
+	<data name="Sale.Installment.Amount.Invalid" xml:space="preserve">
+    <value>Installment amount must be greater than zero.</value>
+  </data>
+	<data name="Sale.Installment.Date.Invalid" xml:space="preserve">
+    <value>Installment due dates must be in non-decreasing order.</value>
+  </data>
+	<data name="Sale.Appointment.NotFound" xml:space="preserve">
+    <value>Appointment not found.</value>
+  </data>
+	<data name="Sale.Appointment.NoService" xml:space="preserve">
+    <value>Appointment has no services.</value>
+  </data>
+	<data name="Installment.NotFound" xml:space="preserve">
+    <value>Installment not found.</value>
+  </data>
+	<data name="Installment.CouldNotUpdate" xml:space="preserve">
+    <value>Installment could not update.</value>
+  </data>
+	<data name="Installment.AlreadyPaid" xml:space="preserve">
+    <value>This installment is already paid.</value>
+  </data>
+	<data name="Installment.Previous.Required" xml:space="preserve">
+    <value>Previous installments must be paid first.</value>
+  </data>
+	<data name="Installment.Payment.Success" xml:space="preserve">
+    <value>Installment paid successfully.</value>
+  </data>
+	<data name="Installment.Overdue.Fetch.Success" xml:space="preserve">
+    <value>Overdue installments retrieved successfully.</value>
+  </data>
+	<data name="Installment.Upcoming.Fetch.Success" xml:space="preserve">
+    <value>Upcoming installments retrieved successfully.</value>
+  </data>
+	<data name="Appointment.Service.Count.Minimum" xml:space="preserve">
+    <value>At least one service must be selected.</value>
+  </data>
+	<data name="Appointment.NotFound" xml:space="preserve">
+    <value>Appointment not found.</value>
+  </data>
+	<data name="Service.InvalidPayload" xml:space="preserve">
+    <value>Invalid request payload.</value>
+  </data>
+	<data name="Service.DropdownDelivered" xml:space="preserve">
+    <value>The services were delivered successfully.</value>
+  </data>
+	<data name="Service.UpdateFailedUniqueConstraint" xml:space="preserve">
+    <value>Update failed. Phone number or email may already be in use.</value>
+  </data>
+	<data name="Service.Updated.Successfully" xml:space="preserve">
+    <value>Record updated successfully.</value>
+  </data>
+	<data name="Service.NotFoundForUpdate" xml:space="preserve">
+    <value>No record found to update.</value>
+  </data>
+	<data name="Service.Inactive" xml:space="preserve">
+    <value>The service is inactive.</value>
+  </data>
+	<data name="Service.Price.Invalid" xml:space="preserve">
+    <value>The price of the service is not applicable.</value>
+  </data>
+	<data name="InvalidPayload" xml:space="preserve">
+    <value>The invalid payload.</value>
+  </data>
+	<data name="Customer.UpdateConflict" xml:space="preserve">
+    <value>The customer update conflict.</value>
+  </data>
+	<data name="Appointment.NoServices" xml:space="preserve">
+    <value>No service was found for the selected appointment.</value>
+  </data>
+
+	<data name="Installment.AmountPositive" xml:space="preserve">
+	  <value>Installment amount must be greater than zero.</value>
+	</data>
+
+	<data name="Installment.DatesOrder" xml:space="preserve">
+	  <value>Installment due dates must be in non-decreasing order.</value>
+	</data>
+
+	<data name="Installment.TotalMismatch" xml:space="preserve">
+	  <value>Total amount does not match the sum of installments.</value>
+	</data>
+
+	<data name="Appointment.AlreadyUpdated" xml:space="preserve">
+	  <value>The appointment has already been updated.</value>
+	</data>
+
+	<data name="Sale.CreatedSuccessfully" xml:space="preserve">
+	  <value>Sale created successfully.</value>
+	</data>
+
+	<data name="Service.AmountUpdated" xml:space="preserve">
+	  <value>Service amount updated successfully.</value>
+	</data>
+
+	<data name="Service.AllExist" xml:space="preserve">
+	  <value>All services already exist.</value>
+	</data>
+
+	<data name="User.EmailAlreadyInUse" xml:space="preserve">
+	  <value>Email is already in use.</value>
+	</data>
+	
+	<data name="User.UsernameAlreadyInUse" xml:space="preserve">
+	  <value>Username is already in use.</value>
+	</data>
+
+	<data name="User.NoneInSystem" xml:space="preserve">
+	  <value>No users found in the system.</value>
+	</data>
+
+	<data name="User.FirstCannotDelete" xml:space="preserve">
+	  <value>The first created user cannot be deleted.</value>
+	</data>
+</root>
