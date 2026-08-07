@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "1nnOd20ZuiQ=",
+  "dgSpecHash": "zos6/MyG+8w=",
   "success": true,
-  "projectFilePath": "C:\\Users\\X\\Desktop\\Projects\\SchedPay_Free\\Back-End\\BL\\BL.csproj",
+  "projectFilePath": "C:\\Users\\X\\Desktop\\Projects\\SchedPay_Free_Public\\Back-End\\BL\\BL.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\X\\.nuget\\packages\\castle.core\\5.2.1\\castle.core.5.2.1.nupkg.sha512",
     "C:\\Users\\X\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.1\\microsoft.data.sqlite.core.10.0.1.nupkg.sha512",

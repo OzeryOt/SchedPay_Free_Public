@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net10.0": {
       "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.1": {
@@ -228,11 +228,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\X\\Desktop\\Projects\\SchedPay_Free\\Back-End\\DTO\\DTO.csproj",
+      "projectUniqueName": "C:\\Users\\X\\Desktop\\Projects\\SchedPay_Free_Public\\Back-End\\DTO\\DTO.csproj",
       "projectName": "DTO",
-      "projectPath": "C:\\Users\\X\\Desktop\\Projects\\SchedPay_Free\\Back-End\\DTO\\DTO.csproj",
+      "projectPath": "C:\\Users\\X\\Desktop\\Projects\\SchedPay_Free_Public\\Back-End\\DTO\\DTO.csproj",
       "packagesPath": "C:\\Users\\X\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\X\\Desktop\\Projects\\SchedPay_Free\\Back-End\\DTO\\obj\\",
+      "outputPath": "C:\\Users\\X\\Desktop\\Projects\\SchedPay_Free_Public\\Back-End\\DTO\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -252,10 +252,11 @@
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\X\\Desktop\\Projects\\SchedPay_Free\\Back-End\\EL\\EL.csproj": {
-              "projectPath": "C:\\Users\\X\\Desktop\\Projects\\SchedPay_Free\\Back-End\\EL\\EL.csproj"
+            "C:\\Users\\X\\Desktop\\Projects\\SchedPay_Free_Public\\Back-End\\EL\\EL.csproj": {
+              "projectPath": "C:\\Users\\X\\Desktop\\Projects\\SchedPay_Free_Public\\Back-End\\EL\\EL.csproj"
             }
           }
         }
@@ -270,10 +271,11 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "10.0.300"
     },
     "frameworks": {
       "net10.0": {
+        "framework": "net10.0",
         "targetAlias": "net10.0",
         "imports": [
           "net461",
@@ -291,7 +293,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

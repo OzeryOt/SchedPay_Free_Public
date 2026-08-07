@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "/PZFzKNNDzI=",
+  "dgSpecHash": "t1wKhaNRrv4=",
   "success": true,
-  "projectFilePath": "C:\\Users\\X\\Desktop\\Projects\\SchedPay_Free\\Back-End\\API\\API.csproj",
+  "projectFilePath": "C:\\Users\\X\\Desktop\\Projects\\SchedPay_Free_Public\\Back-End\\API\\API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\X\\.nuget\\packages\\castle.core\\5.2.1\\castle.core.5.2.1.nupkg.sha512",
     "C:\\Users\\X\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
